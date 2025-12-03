@@ -62,7 +62,7 @@ function Gallery() {
               <div className="relative overflow-hidden rounded-xl shadow-md group cursor-pointer hover:shadow-xl transition-all duration-500">
 
                 {/* Imagen */}
-                <div className="aspect-3/4 overflow-hidden rounded-xl group">
+                <div className="aspect-square overflow-hidden rounded-xl group">
                   <img
                     src={image.imageUrl}
                     alt={`${image.category} - ${image.description}`}
@@ -72,6 +72,7 @@ function Gallery() {
                   />
                 </div>
 
+               
                 {/* Overlay - Más sutil */}
                 <div className="absolute inset-0 bg-linear--to-t from-black/80 via-black/20 to-transparent opacity-0 group-hover:opacity-100 transition-all duration-500 flex items-end justify-start p-5">
                   <div className="transform translate-y-8 group-hover:translate-y-0 transition-transform duration-500 delay-100">
